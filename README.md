@@ -28,8 +28,8 @@
 
 ## 下载与安装
 
-- [GitHub Releases](https://github.com/ASDYYU/LingyiWheel/releases) 提供 `灵异复苏·转盘人生-v0.12.apk` 与对应完整源码包 `LingyiWheel-v0.12-source.zip`。
-- 安装 APK：把安装包发到手机，用文件管理器打开，按提示允许安装未知来源应用；也可以使用 `adb install -r 灵异复苏·转盘人生-v0.12.apk`。
+- [GitHub Releases](https://github.com/ASDYYU/LingyiWheel/releases) 提供 `LingyiWheel-v0.12.apk` 与对应完整源码包 `LingyiWheel-v0.12-source.zip`。GitHub Release 的资源名不支持中文字符，APK 下载后的内容与本地 `灵异复苏·转盘人生-v0.12.apk` 相同。
+- 安装 APK：把安装包发到手机，用文件管理器打开，按提示允许安装未知来源应用；也可以使用 `adb install -r LingyiWheel-v0.12.apk`。
 - 后续升级请使用同一签名；换了签名需要先卸载旧版本。
 - 网页版：下载仓库后打开 `source/index.v0.12.html`，并保证同目录存在 `source/bgm.m4a` 与 `source/icon.png`。页面不需要网络，也可以把这三个文件放到本地静态服务器上打开。
 
