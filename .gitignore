@@ -1,0 +1,12 @@
+signing/
+dist/
+source/__pycache__/
+__pycache__/
+*.pyc
+*.idsig
+.DS_Store
+source/index-v0.10.html
+source/index.v0.11.html
+source/enh.css
+source/enh.js
+source/test-*.js

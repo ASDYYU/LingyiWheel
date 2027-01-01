@@ -1,0 +1,137 @@
+<div class="gate" id="gate">
+  <div class="gate-frame">
+    <img class="gate-icon" src="icon.png" alt="" aria-hidden="true">
+    <div class="gate-topline">灵异复苏 · 离线同人</div>
+    <h1 class="gate-title">转盘人生</h1>
+    <div class="gate-sub">以《神秘复苏》为底 · 二创互动</div>
+    <p class="gate-quote">“红月之后，鬼从故事里走了出来。”</p>
+    <p class="gate-desc">抽一条命格，走完这一世。<br>活下来，或者成为档案里的下一个编号。</p>
+    <button class="gate-start" id="gateStart">推开那扇门</button>
+    <div class="gate-links">
+      <button id="gateCodex">图鉴</button>
+      <button id="gateWorld">世界设定</button>
+    </div>
+    <div class="gate-foot">根据《神秘复苏》世界观改编 · 非官方二创 · 离线版</div>
+  </div>
+</div>
+<div class="world" id="worldPanel">
+  <div class="world-inner">
+    <div class="world-head">
+      <button class="miu-back" id="worldClose" type="button" aria-label="返回"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h2>世界设定</h2>
+      <span class="miu-head-pad"></span>
+    </div>
+    <p class="world-lead">红月之后，灵异复苏。鬼从故事里走出来，带着自己的规矩，也带着自己的执念。活人要做的，往往不是战胜它，而是记住它的规矩，然后活到下一次天亮。</p>
+    <div class="world-grid">
+      <div class="world-card"><h3>普通人</h3><p>没有鬼，只有一条命。靠胆量、运气和一点保命的东西，在灵异事件里活下来。</p></div>
+      <div class="world-card"><h3>驭鬼者</h3><p>身体里住着一只鬼，用部分人性换来驾驭灵异的力量，也换来复苏的倒计时。</p></div>
+      <div class="world-card"><h3>厉鬼</h3><p>已经死了，剩下的只有执念与杀人规律。触发了规律的人，会被它找到。</p></div>
+      <div class="world-card"><h3>异类</h3><p>人不像人，鬼不像鬼。还留着人的心思，却已经不再按活人的方式活着。</p></div>
+      <div class="world-card"><h3>总部</h3><p>登记、收容、派队长、封存档案。它保护活人，也把活人写进编号里。</p></div>
+      <div class="world-card"><h3>鬼邮局</h3><p>信使送信换楼层。信分颜色，地址会出错，五楼之上还有不存在的第六层。</p></div>
+      <div class="world-card"><h3>桃花源计划</h3><p>张羡光想让所有人住进画里。画能隔绝灵异，也把画里的人永远留在了另一边。</p></div>
+      <div class="world-card"><h3>鬼域</h3><p>鬼撑开的领域。层数越深，离人越远；在鬼域里，时间、距离和死亡都可能不是原来的样子。</p></div>
+    </div>
+    <p class="world-note">以上为《神秘复苏》同人二创的简化设定，方便本游戏使用；原著细节以原文为准。每一盘都是独立命格，结局由抽到的词条、你的立场和最后的选择一起写下。</p>
+  </div>
+</div>
+<nav class="miu-nav" id="miuNav" aria-label="主导航">
+  <button class="miu-nav-item active" id="navGame" type="button" aria-label="神秘复苏">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.3"/><path d="M12 3.7v16.6M3.7 12h16.6M6.1 6.1l11.8 11.8M17.9 6.1 6.1 17.9"/><circle cx="12" cy="12" r="2.3" fill="currentColor" stroke="none"/></svg>
+    <span>神秘复苏</span>
+  </button>
+  <button class="miu-nav-item miu-nav-slot" type="button" disabled aria-label="预留转盘位">
+    <span class="miu-slot-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5.5v13M5.5 12h13"/></svg></span>
+  </button>
+  <button class="miu-nav-item miu-nav-slot" type="button" disabled aria-label="预留转盘位">
+    <span class="miu-slot-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5.5v13M5.5 12h13"/></svg></span>
+  </button>
+  <button class="miu-nav-item miu-nav-slot" type="button" disabled aria-label="预留转盘位">
+    <span class="miu-slot-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5.5v13M5.5 12h13"/></svg></span>
+  </button>
+  <button class="miu-nav-item" id="navHome" type="button" aria-label="主页">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.1 3.7 9.9v9.7c0 .7.6 1.3 1.3 1.3h4.4v-6.1h5.2v6.1H19c.7 0 1.3-.6 1.3-1.3V9.9L12 3.1z"/></svg>
+    <span>主页</span>
+  </button>
+</nav>
+<div class="about" id="aboutPage" aria-hidden="true">
+  <div class="about-scroll">
+    <div class="about-top">
+      <button class="about-back" id="aboutBack" type="button" aria-label="返回"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    </div>
+    <h1 class="about-title">关于</h1>
+    <section class="about-hero">
+      <img class="about-icon" src="icon.png" alt="">
+      <div>
+        <div class="about-name">灵异复苏<br>转盘人生</div>
+        <div class="about-ver">v0.12 · 离线同人</div>
+      </div>
+    </section>
+    <section class="about-card about-rows">
+      <div class="arow">
+        <span class="arow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span>
+        <div class="arow-main"><div class="arow-title">背景音乐</div><div class="arow-sub">播放完整版 BGM，自动循环</div></div>
+        <button class="miu-switch" id="bgmToggle" type="button" role="switch" aria-checked="true" aria-label="背景音乐"><span class="miu-knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span></button>
+      </div>
+      <div class="arow">
+        <span class="arow-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/></svg></span>
+        <div class="arow-main"><div class="arow-title">减少动效</div><div class="arow-sub">关闭转场和背景动画</div></div>
+        <button class="miu-switch" id="motionToggle" type="button" role="switch" aria-checked="false" aria-label="减少动效"><span class="miu-knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span></button>
+      </div>
+    </section>
+    <div class="about-links">
+      <button class="about-link" id="worldBtn" type="button"><span>世界设定</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      <div class="about-link about-danger">
+        <span>重新开始这一局</span>
+        <button id="resetBtn" type="button">重置</button>
+      </div>
+    </div>
+    <button hidden id="soundBtn" type="button">音效 开</button>
+    <div class="about-sec-head"><span>开发者</span><span class="about-count">1</span></div>
+    <section class="about-card about-dev">
+      <div class="dev-avatar" aria-hidden="true">灵</div>
+      <div class="dev-main">
+        <div class="dev-name">QQ 3757143524</div>
+        <div class="dev-role">开发者 · 策划 / 文案 / 界面</div>
+        <div class="dev-note">AI 辅助生成 · 非官方二创 · 离线运行</div>
+      </div>
+    </section>
+    <div class="about-sec-head"><span>词条星图</span><span class="about-count">22</span></div>
+    <button class="about-card about-cluster" id="aboutCluster" type="button" aria-label="打开世界设定">
+      <span class="cluster" aria-hidden="true">
+        <span class="av" style="left:20%;top:2%;width:38px;height:38px;background:#d27b5c">普</span>
+        <span class="av" style="left:39%;top:0%;width:52px;height:52px;background:#6d8fd8">驭</span>
+        <span class="av" style="left:59%;top:3%;width:46px;height:46px;background:#8f6bc7">鬼</span>
+        <span class="av" style="left:79%;top:7%;width:38px;height:38px;background:#5b9d8a">异</span>
+        <span class="av" style="left:8%;top:17%;width:44px;height:44px;background:#c9a25a">总</span>
+        <span class="av" style="left:26%;top:16%;width:60px;height:60px;background:#d46c7a">邮</span>
+        <span class="av" style="left:47%;top:15%;width:52px;height:52px;background:#5b8fcf">画</span>
+        <span class="av" style="left:66%;top:18%;width:56px;height:56px;background:#bf8760">域</span>
+        <span class="av" style="left:87%;top:21%;width:40px;height:40px;background:#7b6fc9">规</span>
+        <span class="av" style="left:2%;top:40%;width:38px;height:38px;background:#5a9bb5">物</span>
+        <span class="av" style="left:16%;top:38%;width:52px;height:52px;background:#b56b9a">敲</span>
+        <span class="av" style="left:33%;top:38%;width:62px;height:62px;background:#6c86d9">镜</span>
+        <span class="av" style="left:53%;top:37%;width:56px;height:56px;background:#c97b5e">伞</span>
+        <span class="av" style="left:73%;top:40%;width:52px;height:52px;background:#5a9c84">纸</span>
+        <span class="av" style="left:90%;top:44%;width:36px;height:36px;background:#c9a25a">钟</span>
+        <span class="av" style="left:10%;top:62%;width:44px;height:44px;background:#8a6bc7">阶</span>
+        <span class="av" style="left:26%;top:61%;width:54px;height:54px;background:#5e9ccf">影</span>
+        <span class="av" style="left:44%;top:61%;width:60px;height:60px;background:#d46c7a">命</span>
+        <span class="av" style="left:63%;top:61%;width:52px;height:52px;background:#bf8760">档</span>
+        <span class="av" style="left:81%;top:65%;width:40px;height:40px;background:#6c8fd8">终</span>
+        <span class="av" style="left:22%;top:82%;width:38px;height:38px;background:#5a9d8a">周</span>
+        <span class="av" style="left:43%;top:82%;width:44px;height:44px;background:#c9a25a">择</span>
+      </span>
+      <span class="about-caption">点一下词条，翻开世界设定。</span>
+    </button>
+    <section class="about-card about-art">
+      <svg class="about-dots" viewBox="0 0 560 130" role="img" aria-label="LINGYI">
+        <defs><pattern id="miuDots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1.6" cy="1.6" r="1.25" fill="#d9d9df"/></pattern></defs>
+        <text x="280" y="94" text-anchor="middle" font-size="88" font-weight="900" letter-spacing="5" fill="url(#miuDots)" font-family="Arial Black, Impact, Arial, sans-serif">LINGYI</text>
+      </svg>
+      <p class="about-caption">每个字都由细小的命格拼成，放大看看。</p>
+    </section>
+    <div class="about-foot">QQ 3757143524 · 开发者 · AI 辅助生成<br>原著《神秘复苏》· 佛前献花 · 非官方二创</div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
